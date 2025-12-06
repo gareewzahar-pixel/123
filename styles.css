@@ -1,0 +1,110 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.cont{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 10px;
+    background: red;
+}
+
+.cont h2 {
+    font-size: 32px;
+    color: rgb(225, 225, 225);
+}
+
+.cond{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 10px;
+    background: rgb(255, 153, 0);
+}
+
+.cond h3 {
+    font-size: 32px;
+    color: rgb(225, 225, 225);
+}
+
+.con1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 10px;
+    background: rgb(0, 255, 47);
+}
+
+.con1 h4 {
+    font-size: 32px;
+    color: rgb(225, 225, 225);
+}
+
+.con2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 10px;
+    background: rgb(13, 0, 255);
+}
+.con2 h5 {
+    font-size: 32px;
+    color: rgb(225, 225, 225);
+}
+
+.con3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 10px;
+    background: rgb(225, 0, 255);
+}
+
+.con3 h6 {
+    font-size: 32px;
+    color: rgb(225, 225, 225);
+}
+
+
+.con4{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 10px;
+    background: rgb(0, 255, 255);
+}
+.con4 h6 {
+    font-size: 32px;
+    color: rgb(225, 225, 225);
+}
+
+.con8{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 10px;
+    background: rgb(234, 255, 0);
+}
+.con8 ol {
+    font-size: 50px;
+    color: rgb(225, 225, 225);
+}
+
+.body {
+    background-color: #238d68a7;
+}
+
+.ppp {
+  color: green;
+}
